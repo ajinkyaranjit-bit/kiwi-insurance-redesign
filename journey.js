@@ -47,24 +47,24 @@ function callDemo(){
  <button class=outline onclick="demoDial()">Call now <span>↗</span></button>
  <button class=outline onclick="demoSchedule(false)">Request a call back <span>→</span></button>
  <button class=outline onclick="demoSchedule(true)">Schedule a call <span>→</span></button></div>
- <small>Demo only. No real calls or requests will be made.</small>`)
+ <small>Calls and bookings are disabled.</small>`)
 }
 function demoDial(){
- modal('Calling a specialist',`<p role=status>Connecting to Kiwi…</p><small>Simulated call · No number is dialled.</small><button class=btn onclick="dlg.close()">End demo call</button>`)
+ modal('Calling a specialist',`<p role=status>Connecting to Kiwi…</p><small>Simulated call · No number is dialled.</small><button class=btn onclick="dlg.close()">Close</button>`)
 }
 function demoSchedule(later){
  modal(later?'Schedule a call':'Request a call back',`<form class=callForm onsubmit="finishCall(event)">
- <label>Sample mobile number<input value="+91 98XXX XX210" readonly></label>
+ <label>Mobile number<input value="+91 98XXX XX210" readonly></label>
  ${later?`<label>Preferred time · IST<select name=slot><option>Tomorrow, 10 am – 12 pm</option><option>Tomorrow, 2 pm – 4 pm</option><option>Tomorrow, 4 pm – 6 pm</option></select></label>`:'<p>Call me as soon as a specialist is available.</p>'}
- <small>This demo uses a sample number. No request will be sent.</small>
+ <small>No request will be sent.</small>
  <button class=btn>${later?'Confirm time':'Request a call back'}</button></form><button class=link onclick="callDemo()">← Other ways to connect</button>`)
 }
 function finishCall(event){
  event.preventDefault()
  const slot=event.target.elements.slot?.value
- modal('Callback preview',`<p>${slot?slot+' IST':'Next available specialist'} · +91 98XXX XX210</p><small>Demo complete. No call was booked.</small><button class=btn onclick="dlg.close()">Back to quote</button>`)
+ modal('Callback preview',`<p>${slot?slot+' IST':'Next available specialist'} · +91 98XXX XX210</p><small>No call was booked.</small><button class=btn onclick="dlg.close()">Back to quote</button>`)
 }
-function thirdParty(){plate=sample;extras.clear();claim=false;editedHistory=false;paOwned=false;ncb=20;currentBonus=0;idv=295000;go('plans');document.querySelector('.plan').scrollIntoView({block:'center'});document.querySelector('.planAction').focus({preventScroll:true})}
+function thirdParty(){plate=sample;extras.clear();claim=false;editedHistory=false;paOwned=false;ncb=20;currentBonus=0;idv=295000;plan=0;go('plans');document.querySelector('.plan').scrollIntoView({block:'center'});document.querySelector('.planAction').focus({preventScroll:true})}
 function trust(){return '<section class=trust>'+['IRDAI licensed|Registration no. 171','Investor backing|WestBridge Capital','Real people, no bots|One claims specialist','InstaCash|Same-day repair funds','Instant policy|Emailed after payment'].map(s=>'<article><span></span><div><b>'+s.split('|')[0]+'</b><small>'+s.split('|')[1]+'</small></div></article>').join('')+'</section>'}
 function choices(){return '<section class="options section"><article class="box soft"><h3>Buying a new car?</h3><p>Start with your model if you don’t have a registration number yet.</p><button class=outline onclick="newCar()">Cover my new car →</button></article><article class="box soft"><h3>Only need third-party cover?</h3><p>See the price for covering damage to others. Repairs to your own car are excluded.</p><button class=outline onclick="thirdParty()">See third-party price →</button></article></section>'}
 function coverSteps(){
@@ -73,13 +73,13 @@ function coverSteps(){
 }
 function onlyKiwi(){
  const cards=[
- ['Super NCB','Keep part of your no-claim bonus after an eligible claim.','<div class="ticketNCB"><small>After one eligible claim</small><div><b>25%</b> → <b>20%</b></div><small>Illustrative no-claim bonus</small></div><strong class="floatTag"><i>%</i> Super NCB</strong>'],
+ ['Super NCB','Keep part of your no-claim bonus after an eligible claim.','<div class="ticketNCB"><small>After one eligible claim</small><div><b>25%</b> → <b>20%</b></div><small>No-claim bonus</small></div><strong class="floatTag"><i>%</i> Super NCB</strong>'],
  ['Flexi Repair','Group eligible dents and scratches into one claim.','<div class="repairStack"><div>Door scratch</div><div>Bumper dent</div></div><strong class="floatTag">✓ &nbsp; One claim</strong>'],
  ['InstaCash','Access funds when your car is booked in for repairs.','<div class="screenMock"><b>My claim</b><small>Repair booked</small><div class="cashLine">₹</div></div><strong class="floatTag"><i>₹</i> Funds available</strong>'],
  ['PayFirst','Choose your preferred garage and get payment at the time of repair.','<div class="mapMock"><span data-glyph="garage"></span></div><strong class="floatTag">Your garage</strong>']
  ]
  return `<section class="section perks" id="kiwiBenefits"><div class="label">Only at Kiwi</div><h2>When your car needs a repair.</h2><p>See how Kiwi can help with a claim, from the first call to the garage bill.</p><div class="perkGrid">${cards.map(([name,desc,art],i)=>`<article><div class="mini m${i}" aria-hidden="true">${art}</div><h3>${name}</h3><p>${desc}</p></article>`).join('')}</div><article class="specialist"><span data-glyph="support"></span><div><h3>Claims Specialist</h3><p>One person guides you from reporting the damage to getting your car repaired.</p></div><button class="outline" onclick="info('help')">Get help ↗</button></article>
-<details><summary>Same claim, two outcomes</summary><table><thead><tr><th>After a claim</th><th>Standard example</th><th>With selected Kiwi benefits</th></tr></thead><tbody><tr><td>No-claim bonus</td><td>Resets to 0%</td><td>Down one level with Super NCB</td></tr><tr><td>Plastic parts</td><td>Depreciation applies</td><td>No depreciation with Zero Dep</td></tr><tr><td>Garage payment</td><td>Pay first and seek reimbursement</td><td>Payment at repair with PayFirst</td></tr></tbody></table><small>Illustrative comparison. Eligibility, deductibles and policy terms apply.</small></details></section>`
+<details><summary>Same claim, two outcomes</summary><table><thead><tr><th>After a claim</th><th>Standard example</th><th>With selected Kiwi benefits</th></tr></thead><tbody><tr><td>No-claim bonus</td><td>Resets to 0%</td><td>Down one level with Super NCB</td></tr><tr><td>Plastic parts</td><td>Depreciation applies</td><td>No depreciation with Zero Dep</td></tr><tr><td>Garage payment</td><td>Pay first and seek reimbursement</td><td>Payment at repair with PayFirst</td></tr></tbody></table></details></section>`
 }
 function partner(){modal('Partner with Kiwi','<p>For partnership enquiries, visit Kiwi’s contact page.</p><a class=btn target="_blank" rel="noopener" href="https://www.kiwiinsurance.com/contact-us/">Contact Kiwi ↗</a>')}
 function pins(){
@@ -87,5 +87,5 @@ function pins(){
 }
 function pinDetail(i){
  const [name,detail]=[['Flexi Repair','Group eligible minor repairs into a single claim, so you can deal with small dents together.'],['Super NCB','In this example, one eligible claim brings your no-claim bonus down one level instead of resetting it to zero.'],['PayFirst','Use your preferred garage with payment at the time of repair, subject to eligibility.']][i]
- modal(name,'<p>'+detail+'</p><small>Illustrative benefits vary by plan.</small><button class=btn onclick="dlg.close()">Got it</button>')
+ modal(name,'<p>'+detail+'</p><button class=btn onclick="dlg.close()">Got it</button>')
 }

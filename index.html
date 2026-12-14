@@ -1,0 +1,183 @@
+<!doctype html><html lang="en-IN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="A car insurance comparison prototype by Ajinkya Kale. Illustrative prices only."><title>Kiwi Insurance · Car insurance concept</title><style>
+@font-face{font-family:Kiwi;src:url(400.ttf);font-weight:400;font-display:swap}@font-face{font-family:Kiwi;src:url(500.ttf);font-weight:500;font-display:swap}@font-face{font-family:Kiwi;src:url(700.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 Kiwi,Arial,sans-serif;color:#131313;--t:#131313;--l:#dedede;--b:#f7f7f7}button,input,select{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;font-weight:500;transition:.22s}button:hover,summary:hover{color:var(--t)}button:focus-visible,summary:focus-visible{outline:3px solid #131313;outline-offset:3px}header,footer,.flex,.row,.nav,.steps,.strip{display:flex;align-items:center;gap:22px}.row,header,footer,.strip{justify-content:space-between}header,footer,main{width:min(90%,1320px);margin:auto}header{height:86px;border-bottom:1px solid var(--l);font-size:15px}.nav{gap:34px}.brand img{width:116px;display:block}.btn,.outline{border-radius:60px;padding:14px 23px;display:inline-flex;justify-content:center;align-items:center;gap:14px;white-space:nowrap;background:#131313;color:white;border:1px solid #131313}.outline{background:white;color:#131313;border-color:#dedede}.btn:hover,.outline:hover{background:var(--t);color:white;transform:translateY(-2px);border-color:var(--t)}header .outline{padding:10px 18px}svg{width:22px;height:22px;vertical-align:middle;flex:none}.hero{position:relative;isolation:isolate;padding:clamp(64px,6vw,104px) 0;min-height:min(46vw,690px);display:flex;align-items:center}.art{position:absolute;right:-5.5%;top:0;height:100%;width:62%;z-index:-1;object-fit:contain;object-position:center;mask-image:linear-gradient(to right,transparent,#000 15%,#000 96%,transparent 100%);animation:drive .85s ease-out}.hero:before{content:'';position:absolute;inset:0 -5.5% 0 0;background:linear-gradient(0deg,white,transparent 14%,transparent 93%,white);z-index:0;pointer-events:none}.copy{position:relative;width:45%}.label{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--t);font-weight:700}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}h1{font-size:clamp(36px,4.55vw,67px);margin:20px 0}h2{font-size:clamp(32px,3vw,47px)}h3{font-size:23px}p,small,.muted{color:#595959}small{font-size:14px}.lead{font-size:19px;max-width:415px}.plate{display:flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;margin:32px 0 14px;border:1px solid #cbd4d5;background:white;box-shadow:0 10px 35px #152d4210;border-radius:18px;max-width:492px}.plate:focus-within{border-color:var(--t)}.plate input{min-width:0;width:100%;border:0;outline:none;font-weight:500;letter-spacing:1px;text-transform:uppercase;font-size:18px}.ind{font-size:11px;color:#184488;font-weight:700;border-top:3px solid #f59a42;border-bottom:3px solid #277856}.link{color:var(--t);text-decoration:underline;text-underline-offset:4px}.grid,.benefits,.split{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.benefits{border-block:1px solid var(--l);padding:30px 0}.benefits article{display:flex;align-items:center;gap:16px}.benefits svg{width:34px;height:34px;color:var(--t)}.benefits small{display:block;margin-top:4px}.section{margin:70px 0}.section h2{margin:12px 0 30px}.box,dialog{padding:26px;border:1px solid var(--l);border-radius:22px;background:white}.box p{margin:12px 0}.soft{background:var(--b);border:none}.steps{justify-content:center;gap:36px;padding:26px 0;font-size:15px}.steps span{color:#677}.steps .active{color:var(--t);font-weight:700}.strip{padding:14px 22px;background:var(--b);border-radius:18px;gap:15px}.strip img{width:110px;mix-blend-mode:multiply;border-radius:12px}.strip div{flex:1}.strip small{display:block}.title{margin:35px 0 26px}.title p{margin-top:9px}.plan{display:flex;flex-direction:column;position:relative;gap:16px}.plan p{margin:0;min-height:48px}.plan.best{border:2px solid #131313;background:linear-gradient(#f2f2f2,white 65%)}.badge{position:absolute;right:18px;top:-13px;border-radius:25px;background:var(--t);color:white;font-size:13px;padding:4px 13px}.price{font-size:40px;letter-spacing:-1.6px}.repair{background:var(--b);padding:15px;border-radius:14px}.best .repair{background:#eeeeee}.checks{flex:1;line-height:2;font-size:15px}.checks div:before{content:'✓';margin-right:10px;color:var(--t)}.notice{padding:19px 24px;background:#f2f2f2;color:#131313;border-radius:16px;margin:24px 0 14px}.split{grid-template-columns:1.45fr 1fr;align-items:start;gap:30px}.summary{position:sticky;top:16px}.summary .row{margin:15px 0}.summary .btn,dialog .btn{width:100%;margin-top:18px}.opt{border:1px solid var(--l);padding:20px;border-radius:16px;width:100%;text-align:left;margin:8px 0}.opt[aria-pressed=true]{background:#f2f2f2;border-color:var(--t)}.opt small{display:block;font-weight:400;margin-top:5px}.opt strong{white-space:nowrap}.section details{border-bottom:1px solid var(--l);padding:21px 0}summary{cursor:pointer;font-weight:500;font-size:19px}details p{margin-top:12px;max-width:730px}footer{margin-top:70px;border-top:1px solid var(--l);padding:24px 0 45px;font-size:14px}dialog{width:min(94%,510px);max-height:90dvh}dialog::backdrop{background:#08191f66;backdrop-filter:blur(5px)}dialog label,dialog p{display:block;margin:16px 0}select,dialog input{width:100%;padding:12px;border:1px solid #aababa;border-radius:10px;background:white;margin-top:5px}hr{border:none;border-top:1px solid var(--l)}main{animation:appear .35s ease-out}@keyframes appear{from{opacity:0;transform:translateY(10px)}}@keyframes drive{from{opacity:0;transform:translateX(3%)}}@media(max-width:980px){.nav{display:none}.grid,.split{grid-template-columns:1fr}.plan p{min-height:auto}.benefits{gap:14px}.benefits article{align-items:start}.copy{width:53%}.art{height:78%;top:10%;width:59%;object-fit:contain}.plate{gap:6px}.plate input{font-size:15px}.btn{padding:13px 16px}}@media(max-width:760px){header{height:68px}.brand img{width:90px}header .outline{font-size:13px;padding:9px 12px}.hero{padding:32px 0 24px;display:block}.copy{width:100%}.art{position:relative;width:111%;right:5.5%;height:auto;display:block;mask-image:linear-gradient(transparent,#000 12%,#000 84%,transparent);margin-top:10px}.lead{font-size:16px}.plate{margin:20px 0 10px;padding:6px 6px 6px 11px}.plate .btn{font-size:14px;gap:6px;padding:13px}.benefits{grid-template-columns:1fr;gap:22px}.title,footer{align-items:start;flex-direction:column;gap:14px}.strip img{display:none}.strip{padding:15px}.steps{gap:12px;font-size:13px;justify-content:space-between}.section{margin:40px 0}.box{padding:20px}.row{gap:12px}.plan{gap:12px}.flex{gap:10px}h1{font-size:clamp(37px,10vw,53px);margin:12px 0}.summary{position:static}.opt{padding:14px}.label{font-size:11px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="entry.css?v=24"><link rel="preload" as="image" href="champagne.webp"><body><div class=support><span>Design prototype · Sample quotes only</span><a href="https://www.kiwiinsurance.com/contact-us/" target="_blank" rel="noopener">Talk to a specialist ↗</a><button onclick="callDemo()">Request a call back</button></div><header><button class=brand onclick="go('')"><img src=logo.svg alt="Kiwi Insurance"></button><nav class=nav><button onclick="go('')">Car insurance</button><a target="_blank" rel="noopener" href="https://www.kiwiinsurance.com/bike-insurance/">Bike insurance</a><a target="_blank" rel="noopener" href="https://www.kiwiinsurance.com/network-garage/">Garages</a><button onclick="document.getElementById('kiwiBenefits') ? document.getElementById('kiwiBenefits').scrollIntoView() : info('benefits')">Kiwi benefits</button><button onclick="info('claims')">File a claim</button></nav><button class=outline onclick="info('help')">Help & support ↗</button></header><main></main><button class="callFab" aria-label="Request a call back" onclick="callDemo()"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3c0-1-4-2-5-2l-2 2a16 16 0 0 1-7-7l2-2C9 7 8 3 6 3Z"/><path d="M14 3a8 8 0 0 1 7 7M14 7a4 4 0 0 1 3 3"/></svg><span>Request a call back</span></button><footer><small>Design prototype by Ajinkya Kale · Illustrative quotes only · No real policy or payment</small><button onclick="reset()">Reset demo ↺</button></footer><dialog></dialog><script src="controls.js?v=20"></script><script src="journey.js?v=21"></script><script>const $=s=>document.querySelector(s),m=$('main'),dlg=$('dialog'),rs=n=>'₹'+Math.round(n).toLocaleString('en-IN'),sample='MH 02 AB 1234';
+let currentBonus=0,editedHistory=false,paOwned=false,plate=sample,ncb=20,claim=false,idv=295000,plan=2,extras=new Set(),stage='';
+const names=['Third-party','Comprehensive','Super Value Pack'],opts=[['Personal accident','Owner-driver protection up to ₹15 lakh',375],['Engine Secure','Additional protection for engine damage',749],['Roadside Assistance','Towing, flat tyres and battery support',199],['Consumables','Small parts and fluids used in repairs',399],['Key Protect','Replacement keys and locks',249],['Tyre Secure','Tyre and tube damage',449]];
+// Illustrative quote model. Keep the sample discount proportional to the remaining own-damage premium.
+const own=()=>1769+Math.round((idv-295000)*.005)
+const regular=()=>Math.round(own()*ncb/100)
+const extra=()=>ncb?Math.round((own()-regular())*1238/1415):0
+const disc=()=>regular()+extra(),base=i=>3416+(i?own()-disc():0)+(i===2?2408:0),total=()=>base(plan)+[...extras].reduce((s,i)=>s+opts[i][2],0),money=n=>rs(n*1.18);
+const icon=d=>'<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>';
+const icons=['M12 2 3 6v6q1 6 9 10 8-4 9-10V6z M8 12l3 3 5-6','M3 14v-3a9 9 0 0118 0v6q0 4-7 4M3 11h4v7H5q-2 0-2-2zM21 11h-4v7h4z','M14 2 4 14h7l-1 8 10-13h-7z'];
+const infoData={benefits:['Only at Kiwi','Super NCB helps retain part of your bonus after a claim. Flexi Repair lets you group eligible minor repairs. PayFirst supports repairs at your preferred garage. Benefits depend on the selected cover.'],claims:['How a claim works','1. Report the damage and share photos.<br><br>2. A claims specialist helps assess the damage and explains your options.<br><br>3. Choose a garage, review costs and arrange repairs.'],help:['Help & support','This is an interactive design demo. Use the sample registration to compare prices. You can edit the car details, adjust its insured value and try different add-ons. No information is submitted.'],bonus:['How your savings work','In this example, the standard bonus is '+'' ],finish:['Demo complete','You’ve reviewed your example quote. In a live journey, verification and payment would follow. No details were sent or stored.']};
+function modal(title,html){release(dlg);dlg.innerHTML='<div class=row><h3>'+title+'</h3><button aria-label="Close" onclick="dlg.close()" style="font-size:28px">×</button></div>'+html;dlg.showModal()}
+function info(k){let [title,copy]=infoData[k];if(k==='bonus')copy='Your '+ncb+'% no-claim bonus saves '+rs(regular())+'. The demo includes another '+rs(extra())+' from Super NCB on plans covering your car. This is a discount on the base premium, before GST.';modal(title,'<p>'+copy+'</p>'+(k==='claims'?'<a href="https://www.kiwiinsurance.com/claims/" target="_blank" rel="noopener" class=link>Visit Kiwi claims ↗</a>':'')+'<button class=btn onclick="dlg.close();'+(k==='finish'?'reset()':'')+'">'+(k==='finish'?'Restart demo':'Got it')+'</button>')}
+function home(){return `<section class=hero><div class=copy><div class=label>Car insurance</div><h1>Your car, covered.<br><span>Your mind at ease.</span></h1><p class=lead>Compare cover, see your full price and know what you’d pay for a repair.</p><form class=regForm onsubmit="start(event)"><div class=plate><span class=ind aria-hidden=true><i></i>IND</span><span id=plateSlot></span></div><button class=btn>See my price →</button></form><span id=regError role=alert></span><small>Sample quote · GST included · No phone number needed</small><div class=actions>Brand new car? <button class=link onclick="newCar()">Pick your model →</button></div></div><div class=scene><div class=garage><div class="vehicle-stage"><img src=champagne.webp width=1774 height=887 alt="Champagne silver SUV in a bright service garage"></div>${pins()}</div></div></section>${trust()}`+onlyKiwi()+coverSteps()+choices()+faq()}
+function start(e){e.preventDefault();let x=$('#reg'),id=formatPlate(x.value);if(!id){$('#regError').textContent='Enter a car number like MH 02 AB 1234, or use the sample number.';x.setAttribute('aria-invalid','true');x.focus();return}plate=id;idv=295000;extras.clear();editedHistory=false;paOwned=false;claim=false;currentBonus=0;ncb=20;go('confirm')}
+function updateIdv(value){
+ if(stage!=='plans')return
+ idv=value
+ document.querySelectorAll('.plan .premium').forEach((el,i)=>el.outerHTML=premium(i))
+ const picker=document.getElementById('idvPicker')
+ release(picker)
+ mountIdv(idv,updateIdv)
+ picker.querySelector('button').focus({preventScroll:true})
+ document.querySelector('#quoteStatus').textContent='Car value updated to '+rs(idv)+'. Comprehensive now costs '+money(base(1))+' a year.'
+}
+function faq(){
+ const questions=stage==='extras'?[
+ ['Can I change my add-ons later?', 'Use the back arrow on the review screen to change your selections before purchase. For changes after purchase, check with Kiwi.'],
+ ['When would Engine Secure help?', 'Consider where you drive and park during heavy rain. Check the policy wording for covered engine damage and exclusions.'],
+ ['Do add-ons change my NCB?', 'Selecting extras changes the total price. Your NCB and Super NCB discounts stay on the own-damage premium.']
+ ]:stage==='plans'?[
+ ['How does car value (IDV) affect my price?', 'IDV is the insured value of your car if it is stolen or declared a total loss. Choose a different amount above the cards to compare own-damage prices. The third-party price stays the same.'],
+ ['Why would I pay for part of a repair?', 'A deductible is the amount you pay towards an approved claim. Depreciation can also reduce what the insurer pays for parts. The bumper example shows the difference for the same repair.'],
+ ['Does the annual price include GST and my bonus?', 'Yes. Each plan shows its base premium and GST. Your no-claim bonus applies to own-damage cover. When Super NCB applies, select the gold strip under your car details for the breakdown.'],
+ ['Can I change the details used for this quote?', 'Choose Edit details beside your car to update the registration, claim history or bonus. You can also change the insured value above the plans.'],
+ ['What happens after I choose a plan?', 'You can add or remove extras and review the total before you finish the demo. No payment is taken.']
+ ]:[
+ ['Do I need a phone number to see prices?', 'No. Select See my price to compare the three plans using the sample registration. You can change the number before you start.'],
+ ['What if my car is brand new?', 'Choose Pick your model under the registration field. The new-car preview shows the details you would need next. Sample prices are available for renewals only.'],
+ ['Where do my car details come from?', 'This demo uses a sample vehicle for every registration. It does not look up your details in a vehicle database.'],
+ ['What can I compare across plans?', 'Compare annual prices including GST, what each plan covers and how much you might pay for the same bumper repair.'],
+ ['Who helps me during a claim?', 'A claims specialist helps you report the damage, understand repair options and arrange the next steps. Select File a claim in the navigation for more details.']
+ ]
+ return '<section class="section faq"><div><div class=label>Good to know</div><h2>'+(stage==='extras'?'Questions about add-ons':stage==='plans'?'Questions about your quote':'Before you get a quote')+'</h2></div><div>'+questions.map(([q,a])=>'<details name="answers"><summary>'+q+'</summary><p>'+a+'</p></details>').join('')+'</div></section>'
+}
+function strip(){
+ const [target,label]={plans:['','Car insurance'],extras:['plans','Your plan'],review:['extras','Add-ons']}[stage]
+ return `<div class=steps><button class=backStep aria-label="Back to ${label}" title="Back to ${label}" onclick="go('${target}')"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>${['plans','extras','review'].map((k,i)=>'<span class="'+(stage===k?'active':'')+'">'+(i+1)+' · '+['Your plan','Add-ons','Review'][i]+'</span>').join('')}</div><section class=vehiclePanel><div class=strip><img src=vento.webp width=110 height=auto style="aspect-ratio:3/2;height:auto" alt=""><div><b>2019 Volkswagen Vento · ${plate}</b><small class="vehicleMeta">Policy ends 28 Dec 2026 · Petrol · 1,498 cc · ${claim?'Claim last year':'No claims last year'} · ${ncb}% NCB</small></div><button class=link onclick="edit()">Edit details</button></div></section>`}
+function edit(){modal('Edit quote details','<div id=fields></div>');mountForm({plate,claim,ncb,idv},(a,b,c,d)=>{editedHistory=editedHistory||b!==claim||c!==ncb;plate=a;claim=b;if(c!==ncb&&!b)currentBonus=({20:0,25:20,35:25,45:35,50:45})[c]||0;ncb=c;idv=d;dlg.close();render()})}
+const covers=[
+ ['Third-party damage','Covers injury to other people or damage to their property caused by your car.',0,0],
+ ['Damage to your car','Helps pay for accident repairs to your Vento. Your deductible still applies.',1,1],
+ ['Theft','If your car is stolen and not recovered, the insured value (IDV) is the basis for the payout.',2,1],
+ ['Fire','Helps pay for repairs if a fire damages your car.',3,1],
+ ['Flood','Covers direct flood damage. Water entering the engine can require separate cover.',4,1],
+ ['Super NCB','Helps you keep part of your no-claim bonus after an eligible claim. See the savings breakdown when you choose this plan.',5,1],
+ ['Zero depreciation','Reduces deductions for depreciation on eligible replacement parts. You still pay the deductible.',8,2],
+ ['Normal wear and tear','Routine tyre wear and parts wearing out over time are excluded.',6,3],
+ ['Mechanical breakdown','A mechanical fault on its own is excluded from this sample cover.',7,3]
+]
+function coverImage(i){let n=covers[i][2];return `<i aria-hidden="true" class="miniCover" style="background-position:${n%3*50}% ${Math.floor(n/3)*50}%"></i>`}
+function covered(i,p){return p>=covers[i][3]}
+function coverCopy(i,p){
+ if(!covered(i,p)&&i===6&&p===1)return 'Depreciation on replaced parts can reduce your payout. The Super Value Pack includes zero depreciation.'
+ if(!covered(i,p)&&p===0&&i<7)return 'Third-party cover does not include this benefit. '+(i===6?'See the Super Value Pack.':'Compare the two plans that cover your own car.')
+ return covers[i][1]
+}
+function coverRow(i,p){return `<div class="coverRow ${covered(i,p)?'':'excluded'}">${coverImage(i)}<div><b>${covers[i][0]}</b><small>${coverCopy(i,p)}</small></div></div>`}
+function showCover(p,yes,only){
+ hideHint()
+ let ids=only===undefined?covers.map((_,i)=>i).filter(i=>covered(i,p)===yes):[only]
+ modal(yes?'What’s covered':'What’s not covered',`<p>${names[p]} · Sample cover</p>${ids.map(i=>coverRow(i,p)).join('')}<button class=btn onclick="dlg.close()">Got it</button>`)
+}
+function hideHint(){document.getElementById('coverHint')?.remove()}
+function hint(el,i,p){
+ hideHint()
+ const tip=document.createElement('div')
+ tip.id='coverHint';tip.setAttribute('role','tooltip')
+ tip.innerHTML=coverRow(i,p);document.body.append(tip)
+ const a=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight
+ tip.style.left=(a.right+w+12<innerWidth?a.right+10:Math.max(8,a.left-w-10))+'px'
+ tip.style.top=Math.max(8,Math.min(innerHeight-h-8,a.top-h/2+14))+'px'
+}
+addEventListener('scroll',hideHint,true)
+addEventListener('resize',hideHint)
+addEventListener('keydown',e=>{if(e.key==='Escape')hideHint()})
+function coverageList(p){
+ return `<div class=coverList><small style="display:block;margin-bottom:6px;font-weight:500">${[1,4,5][p]} of 5 listed benefits included</small>${[[0],[1],[2,3,4],[5],[6]].map(group=>`<div class="${covered(group[0],p)?'yes':'no'}"><span aria-hidden=true data-mark="${covered(group[0],p)?'yes':'no'}"></span>${group.map(i=>`<button aria-label="${covers[i][0]}, ${covered(i,p)?'included':'not included'}. ${coverCopy(i,p)}" onmouseenter="hint(this,${i},${p})" onmouseleave="hideHint()" onfocus="hint(this,${i},${p})" onblur="hideHint()" onclick="showCover(${p},${covered(i,p)},${i})">${covers[i][0]}</button>`).join(', ')}</div>`).join('')}</div>
+ <div class=coverLinks><button onclick="showCover(${p},true)">What’s covered</button><button onclick="showCover(${p},false)">What’s not covered</button></div>
+ <button class=planAction onclick="choose(${p})">Choose ${names[p]} →</button>`
+}
+
+function repairExample(i){
+ const amount=['₹20,000','≈ ₹11,000','₹1,000'][i]
+ return `<div class="payExample">
+  <span class="cashPhoto cash${i}" aria-hidden="true"></span>
+  <div class="payCaption">You pay <strong>${amount}</strong><span>for a ₹20,000 bumper repair.</span></div>
+  <button class="explain" aria-label="How your repair cost is calculated for ${names[i]}" onclick="repairBreakdown(${i})" data-mark="help"></button>
+ </div>`
+}
+function repairBreakdown(i){
+ const reasons=['Third-party cover doesn’t pay for damage to your own car, so you pay the full ₹20,000.','In this example, depreciation accounts for ₹10,000 of the plastic parts bill. Add the ₹1,000 deductible and your share is about ₹11,000.','Zero depreciation covers the full value of the eligible parts. You pay only the ₹1,000 deductible.']
+ modal(names[i]+' · Repair example','<p>'+reasons[i]+'</p>'+(i?'<p>The deductible is the part of an approved claim you pay yourself.</p>':'')+'<small>Illustrative amounts. Actual payouts depend on your policy.</small><button class=btn onclick="dlg.close()">Got it</button>')
+}
+function premium(i){
+ return `<div class="premium"><div><b class="price">${money(base(i))}</b> <span>/ year</span></div>
+ <small>${rs(base(i))} + ${rs(base(i)*.18)} GST</small>
+ ${i&&ncb?`<button class="goldChip planSaving" onclick="info('bonus')" aria-label="How Super NCB saves an extra ${rs(extra())} before GST"><i class="goldCoin" aria-hidden="true">S</i> Super NCB extra <b>−${rs(extra())}</b></button>`:''}</div>`
+}
+function plans(){
+ return `<div class="row title"><div><h2>Choose a plan</h2><p>Annual prices include GST. Compare what you’d pay for the same repair.</p></div><div id=idvPicker></div><span id=quoteStatus role=status></span></div>
+ <div class="grid quoteGrid ${ncb?'withSavings':''}">${names.map((n,i)=>`<article class="box plan ${i===2?'best':''}">
+ ${i===2?'<span class=badge>Most protection</span>':''}
+ <div class="planHead"><h3>${n}</h3>${premium(i)}<p>${['Covers damage to others only.','Adds cover for your car, with depreciation.','Covers your car with zero depreciation.'][i]}</p></div>
+ ${coverageList(i)}${repairExample(i)}
+ ${i===2?'<div class=socialProof>6 in 10 owners choose this · Demo data</div>':''}
+ </article>`).join('')}</div><div style="margin-top:22px"></div><small>Illustration only. The example assumes ₹20,000 in eligible plastic parts, 50% depreciation where applicable and a ₹1,000 deductible for own damage. Actual payouts depend on policy terms.</small>`+faq()
+}
+function choose(i){
+
+
+ if(!paOwned)extras.add(0)
+ if(!i)extras=new Set(paOwned?[]:[0])
+ plan=i;go('extras')
+ const offer=document.querySelector('.summary .special')
+ if(!offer||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ const watch=new IntersectionObserver(entries=>{
+ if(!offer.isConnected){watch.disconnect();return}
+ if(!entries[0].isIntersecting)return
+ watch.disconnect()
+ const panel=offer.closest('.summary')
+ panel.classList.add('celebrate')
+ const start=performance.now()
+ function show(now){
+ if(!offer.isConnected)return
+ const progress=Math.min(1,(now-start)/850)
+ offer.querySelector('b').textContent='− '+rs(extra()*(1-(1-progress)**3))
+ if(progress<1)requestAnimationFrame(show)
+ }
+ requestAnimationFrame(show)
+ })
+ watch.observe(offer)
+}
+function toggle(i){
+ if(i===0)paOwned=!paOwned
+ extras.has(i)?extras.delete(i):extras.add(i)
+ let y=scrollY;render();scrollTo(0,y);$('#opt'+i).focus({preventScroll:true})
+}
+function summary(review){
+ const row=(label,value,style='')=>`<div class="row ${style}"><span>${label}</span><b>${value<0?'− ':''}${rs(Math.abs(value))}</b></div>`
+ const bonus=regular()
+ return `<section class="box summary"><h3>${names[plan]}</h3>
+ ${row('Third-party',3416)}
+ ${plan?row('Own damage',own())+(ncb?row('Your NCB · '+ncb+'%',-bonus,'saving')+row('<i class=goldCoin>S</i> Kiwi Super NCB extra',-extra(),'saving special'):''):''}
+ ${plan===2?row('Zero depreciation',2408):''}
+ ${[...extras].sort().map(i=>row(opts[i][0],opts[i][2])).join('')}
+ ${row('GST · 18%',Math.round(total()*.18))}
+ <hr><div class=row><b>Annual total</b><b class=price aria-live=polite>${money(total())}</b></div><small>Includes GST</small>
+ ${plan&&ncb?`<div class=bonusBox><b>You save ${rs(disc())} this year</b><button class=link onclick="info('bonus')">How Super NCB works ↗</button></div>`:''}
+ <button class=btn onclick="${review?"info('finish')":"go('review')"}">${review?'Finish demo':'Review quote →'}</button></section>`
+}
+const symbols=['','M12 2Q4 12 4 15a8 8 0 0 0 16 0Q20 12 12 2ZM8 15q0 3 3 4','M2 17V5h12v12H8M14 9h4l4 5v3h-2M4 17H2M14 17h2M8 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0M20 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0','M12 2l9 5v10l-9 5-9-5V7zM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0','M14 12a6 6 0 1 0-3-3L2 18v4h4v-3h3v-3zM17 7h.1','M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0']
+function card(i){
+ let [name,desc,p]=opts[i]
+ return `<label class=extraCard><input type=checkbox id=opt${i} onchange="toggle(${i})" ${extras.has(i)?'checked':''}><i>${icon(symbols[i])}</i><b>${name}</b><small>${desc}</small><strong>+ ${rs(p)}</strong></label>`
+}
+function adds(review){
+ return `<div class="row title"><h2>${review?'Review your quote':'Choose add-ons'}</h2></div>
+ ${!review?'<button class=mobileQuote onclick="document.querySelector(\'.summary\').scrollIntoView({block:\'start\'})">Annual total · '+money(total())+' incl. GST ↓</button>':''}<div class="split customize"><section>
+ ${review?`<section class=reviewFacts><h3>Your cover</h3>${plan?'<div class=row><span>Insured value (IDV)</span><b>'+rs(idv)+'</b></div>':''}<div class=row><span>Personal accident</span><b>${paOwned?'Already covered':'₹15 lakh'}</b></div><div class=row><span>Optional extras</span><b>${[...extras].filter(i=>i).map(i=>opts[i][0]).join(', ')||'None'}</b></div><div class=coverLinks><button onclick="showCover(plan,true)">What’s covered</button><button onclick="showCover(plan,false)">What’s not covered</button></div></section><div class=notice>Use the back arrow to change your add-ons.</div><button class=link onclick="info('claims')">How claims work ↗</button>`:`
+ <div class=accident><div><b>Personal accident · ₹15 lakh</b><small>For you as the owner-driver</small></div>
+ <div class=seg role=group aria-label="Personal accident cover"><button id=opt0 aria-pressed="${!paOwned}" onclick="if(paOwned)toggle(0)">${paOwned?'Add':'Added'} · ₹375</button><button aria-pressed="${paOwned}" onclick="if(!paOwned)toggle(0)">I already have it</button></div></div>
+ ${plan?`<h3>Recommended add-ons</h3><div class=extraGrid>${card(1)+card(2)}</div><h3>More add-ons</h3><div class=extraGrid>${[3,4,5].map(card).join('')}</div><small>Return to Invoice is unavailable for this seven-year-old car in this demo.</small>`:''}
+ <small>Sample add-on prices exclude GST. Your total includes GST.</small>`}</section>${summary(review)}</div>${review?'':faq()}`
+}
+function render(){hideHint();release(m);stage=location.hash.slice(1);if(['review','extras'].includes(stage)&&!paOwned)extras.add(0);if(!['confirm','plans','extras','review'].includes(stage))stage='';document.body.dataset.screen=stage||'home';m.innerHTML=stage==='confirm'?'<div id=checkCar></div>':stage?strip()+(stage==='plans'?plans():adds(stage==='review')):home();if(stage==='confirm')mountCheck({plate,claim,current:currentBonus},(a,b,c)=>{claim=a;currentBonus=b;ncb=c;editedHistory=true;reveal()},()=>{history.replaceState(null,'',location.pathname);render();scrollTo(0,0);$('#reg').value=plate;$('#reg').select()});entryControls();if(!stage&&$('#reg'))$('#reg').value=plate;if(stage==='plans')coverMarks();mountIdv(idv,updateIdv);document.title='Kiwi concept · '+({confirm:'Your car',plans:'Your plan',extras:'Add-ons',review:'Review quote'}[stage]||'Car insurance');}
+function go(s){if(stage!==s)history.pushState(null,'',location.pathname+(s?'#'+s:''));render();scrollTo(0,0)}
+function reset(){currentBonus=0;plate=sample;claim=false;ncb=20;idv=295000;extras.clear();editedHistory=false;paOwned=false;plan=2;go('')}
+onpopstate=()=>{render();scrollTo(0,0)};render();
+</script></body></html>

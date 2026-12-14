@@ -33,7 +33,7 @@ function reveal(){
  const target=mini.getBoundingClientRect()
  animate(layer,[{opacity:1},{opacity:0}],400)
  animate(floating,[{transform:middle},{transform:move(target.x,target.y,target.width/w)}],630).onfinish=()=>{mini.style.visibility='';clean()}
- document.querySelectorAll('.title,.plan,.notice').forEach((el,i)=>animate(el,[{opacity:0,transform:'translateX(32px)'},{opacity:1,transform:'none'}],480,230+i*83))
+ document.querySelectorAll('.title,.plan,.notice').forEach((el,i)=>animate(el,[{opacity:0,transform:innerWidth<901?'translateY(10px)':'translateX(32px)'},{opacity:1,transform:'none'}],480,230+i*83))
  },1640)
 }
 function formatPlate(s){

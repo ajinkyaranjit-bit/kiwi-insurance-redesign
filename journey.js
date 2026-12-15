@@ -68,18 +68,19 @@ function thirdParty(){plate=sample;extras.clear();claim=false;editedHistory=fals
 function trust(){return '<section class=trust>'+['IRDAI licensed|Registration no. 171','Investor backing|WestBridge Capital','Real people, no bots|One claims specialist','InstaCash|Same-day repair funds','Instant policy|Emailed after payment'].map(s=>'<article><span></span><div><b>'+s.split('|')[0]+'</b><small>'+s.split('|')[1]+'</small></div></article>').join('')+'</section>'}
 function choices(){return '<section class="options section"><article class="box soft"><h3>Buying a new car?</h3><p>Start with your model if you don’t have a registration number yet.</p><button class=outline onclick="newCar()">Cover my new car →</button></article><article class="box soft"><h3>Only need third-party cover?</h3><p>See the price for covering damage to others. Repairs to your own car are excluded.</p><button class=outline onclick="thirdParty()">See third-party price →</button></article></section>'}
 function coverSteps(){
- const steps=[['Get your price','Enter your registration number and confirm your claim history to see annual prices including GST.'],['Compare three plans','See what each plan covers and how much you’d pay for the same ₹20,000 repair.'],['Choose your extras','Select add-ons and check the updated total before you review your quote.']]
- return `<section class="section guide"><div class="guideIntro"><div class="label">How it works</div><h2>Three steps to your cover.</h2><button class="btn" onclick="document.getElementById('reg').focus()">Get my quote ↑</button></div><ol>${steps.map(([name,desc],i)=>`<li class="illustrated"><span class="ordinal">${i+1}</span>${illustration(i)}<h3>${name}</h3><p>${desc}</p></li>`).join('')}</ol></section>`
+ const steps=[['Get your price','Enter your car number and confirm your claim history.'],['Compare three plans','Compare annual prices and your share of a ₹20,000 repair.'],['Choose your extras','Add optional cover and review your total including GST.']]
+ return `<section class="section quickCover"><div class="guideIntro"><div class="label">How it works</div><h2>Three steps to your cover.</h2><p class="sectionIntro">Start with your car number. You can check prices before sharing a phone number.</p><button class="btn" onclick="document.getElementById('reg').focus()">Get my quote ↑</button></div><ol>${steps.map(([name,desc],i)=>`<li><div><h3>${name}</h3><p>${desc}</p></div><div class="coverArt">${illustration(i)}</div></li>`).join('')}</ol></section>`
 }
 function onlyKiwi(){
- const cards=[
- ['Super NCB','Keep part of your no-claim bonus after an eligible claim.','<div class="ticketNCB"><small>After one eligible claim</small><div><b>25%</b> → <b>20%</b></div><small>No-claim bonus</small></div><strong class="floatTag"><i>%</i> Super NCB</strong>'],
- ['Flexi Repair','Group eligible dents and scratches into one claim.','<div class="repairStack"><div>Door scratch</div><div>Bumper dent</div></div><strong class="floatTag">✓ &nbsp; One claim</strong>'],
- ['InstaCash','Access funds when your car is booked in for repairs.','<div class="screenMock"><b>My claim</b><small>Repair booked</small><div class="cashLine">₹</div></div><strong class="floatTag"><i>₹</i> Funds available</strong>'],
- ['PayFirst','Choose your preferred garage and get payment at the time of repair.','<div class="mapMock"><span data-glyph="garage"></span></div><strong class="floatTag">Your garage</strong>']
- ]
- return `<section class="section perks" id="kiwiBenefits"><div class="label">Only at Kiwi</div><h2>When your car needs a repair.</h2><p>See how Kiwi can help with a claim, from the first call to the garage bill.</p><div class="perkGrid">${cards.map(([name,desc,art],i)=>`<article><div class="mini m${i}" aria-hidden="true">${art}</div><h3>${name}</h3><p>${desc}</p></article>`).join('')}</div><article class="specialist"><span data-glyph="support"></span><div><h3>Claims Specialist</h3><p>One person guides you from reporting the damage to getting your car repaired.</p></div><button class="outline" onclick="info('help')">Get help ↗</button></article>
-<details><summary>Same claim, two outcomes</summary><table><thead><tr><th>After a claim</th><th>Standard example</th><th>With selected Kiwi benefits</th></tr></thead><tbody><tr><td>No-claim bonus</td><td>Resets to 0%</td><td>Down one level with Super NCB</td></tr><tr><td>Plastic parts</td><td>Depreciation applies</td><td>No depreciation with Zero Dep</td></tr><tr><td>Garage payment</td><td>Pay first and seek reimbursement</td><td>Payment at repair with PayFirst</td></tr></tbody></table></details></section>`
+ return `<section class="section perks" id="kiwiBenefits"><div class="label">Only at Kiwi</div><h2>When your car needs a repair.</h2>
+ <div class="benefitBoard">
+ <article class="bonusFeature"><div><strong class="goldChip planSaving"><i class="goldCoin" aria-hidden="true">S</i> Super NCB</strong>
+ <h3>Same claim, two outcomes.</h3><p>Say your no-claim bonus is 25%. Here’s what happens at renewal after one eligible claim.</p></div>
+ <div class="bonusChart"><div><b>0%</b>Standard NCB</div><div><b>20%</b>With Super NCB</div></div></article>
+ <article class="flexiFeature"><div><h3>Flexi Repair</h3><p>Group eligible dents and scratches into one claim.</p></div><div class="damagePair" aria-hidden="true"><span>Door scratch</span><span>Bumper dent</span><strong>✓ One claim</strong></div></article>
+ <article class="payFeature"><h3>Paying for repairs</h3><div><p><strong>InstaCash</strong>Access funds when your car is booked for repairs.</p><p><strong>PayFirst</strong>Choose your garage and get paid at the time of repair.</p></div></article>
+ </div>
+<details><summary>Compare bonus, parts and garage payments</summary><table><thead><tr><th>After a claim</th><th>Standard example</th><th>With selected Kiwi benefits</th></tr></thead><tbody><tr><td>No-claim bonus</td><td>Resets to 0%</td><td>Down one level with Super NCB</td></tr><tr><td>Plastic parts</td><td>Depreciation applies</td><td>No depreciation with Zero Dep</td></tr><tr><td>Garage payment</td><td>Pay first and seek reimbursement</td><td>Payment at repair with PayFirst</td></tr></tbody></table></details></section>`
 }
 function partner(){modal('Partner with Kiwi','<p>For partnership enquiries, visit Kiwi’s contact page.</p><a class=btn target="_blank" rel="noopener" href="https://www.kiwiinsurance.com/contact-us/">Contact Kiwi ↗</a>')}
 function pins(){
@@ -88,4 +89,73 @@ function pins(){
 function pinDetail(i){
  const [name,detail]=[['Flexi Repair','Group eligible minor repairs into a single claim, so you can deal with small dents together.'],['Super NCB','In this example, one eligible claim brings your no-claim bonus down one level instead of resetting it to zero.'],['PayFirst','Use your preferred garage with payment at the time of repair, subject to eligibility.']][i]
  modal(name,'<p>'+detail+'</p><button class=btn onclick="dlg.close()">Got it</button>')
+}
+
+function claimWalk(){
+ const stages=[
+ ['Report the damage','Share what happened and tell Kiwi if you need roadside or medical help.'],
+ ['Meet your specialist','One claims specialist stays with you through the entire claim.'],
+ ['Get an assessment','Kiwi reviews the damage. Your specialist explains what’s covered.'],
+ ['Follow the repair','Your specialist coordinates with the garage and keeps you updated.'],
+ ['Collect your car','Once repairs are complete and the claim is settled, pick up your car.']]
+ return `<section class="section claimWalk" id="claim-tracking"><div class="label">After you’re covered</div>
+ <div class="claimHeading"><div><h2>From damage to delivery.</h2><p class="sectionIntro">One claims specialist guides you from the first report to pickup.</p></div></div>
+ <div class="walkGrid"><div class="walkSteps">${stages.map(([title,detail],i)=>`<button type="button" aria-pressed="${i===0}" aria-describedby="stageNote${i}"><span>0${i+1}</span>${title}</button>`).join('')}</div>
+ <div class="walkShow">
+ ${stages.map(([title,detail],i)=>`<div class="walkSlide" aria-hidden="${i!==0}"><p id="stageNote${i}">${detail}</p><img width="400" height="300" src="claim-${i}.png" alt=""></div>`).join('')}</div></div>
+ <div class="claimSupport"><span data-glyph="support"></span><h3>Need help with a claim?</h3><button class="outline" onclick="info('help')">Talk to a specialist ↗</button><a class="btn" href="https://www.kiwiinsurance.com/claims/" target="_blank" rel="noopener noreferrer">File a claim ↗</a></div></section>`
+}
+let stopClaims=()=>{}
+function startClaims(){
+ const root=document.querySelector('.walkGrid')
+ if(!root)return
+ const steps=[...root.querySelectorAll('.walkSteps button')],slides=[...root.querySelectorAll('.walkSlide')]
+ const cards=[...document.querySelectorAll('.quickCover li')]
+ let frame=0,active=-1,cover=-1,lastY=scrollY
+ function show(i){
+  if(i===active)return
+  active=i
+  steps.forEach((b,j)=>{b.setAttribute('aria-pressed',i===j);slides[j].setAttribute('aria-hidden',i!==j)})
+ }
+ function nearest(items,anchor){
+  const centers=items.map(el=>{const r=el.getBoundingClientRect();return r.top+r.height/2})
+  return centers.reduce((best,v,i)=>Math.abs(v-anchor)<Math.abs(centers[best]-anchor)?i:best,0)
+ }
+ function sync(){
+  frame=0
+  lastY=scrollY
+  const next=nearest(cards,innerHeight*.51)
+  const claim=nearest(steps,innerHeight*(innerWidth<=760?.36:.49))
+  if(next!==cover){
+   cover=next
+   cards.forEach((el,i)=>i===cover?el.setAttribute('aria-current','step'):el.removeAttribute('aria-current'))
+  }
+  show(claim)
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(sync)}
+ function onScroll(){if(scrollY!==lastY)schedule()}
+ steps.forEach((b,i)=>{
+  b.onpointerenter=e=>{if(e.pointerType==='mouse'&&scrollY===lastY&&!frame)show(i)}
+  b.onfocus=b.onclick=()=>show(i)
+ })
+ root.onpointerleave=e=>{if(e.pointerType==='mouse'&&!root.contains(document.activeElement))schedule()}
+ window.addEventListener('scroll',onScroll,{passive:true})
+ window.addEventListener('resize',schedule)
+ sync()
+ stopClaims=()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',schedule)}
+}
+function claimApp(){
+ const items=[
+ ['View your policy','M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6 M9 16h4'],
+ ['Pay challans','M5 3l3 2 4-2 4 2 3-2v18l-3-2-4 2-4-2-3 2z M9 9h6 M9 13h4'],
+ ['Recharge FASTag','M3 9h11v10H3z M3 12h11 M17 7q4 4 0 8 M20 4q7 7 0 14'],
+ ['Check PUC expiry','M20 3C18 7 5 3 5 13a7 7 0 0 0 7 7c9 0 9-11 8-17z M3 22l12-12']]
+ return `<section class="section claimApp" id="kiwi-app"><div class="claimPitch"><div class="label">Kiwi Insurance app</div>
+ <h2>Four car essentials. One app.</h2><p class="sectionIntro">Keep your policy handy and manage everyday car payments and renewals.</p>
+ <ul>${items.map(([name,path])=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>${name}</li>`).join('')}</ul>
+  <div class="claimStores">
+ <a href="https://apps.apple.com/in/app/kiwi-insurance/id6809927205" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M17 1c0 2-2 5-5 5 0-3 2-5 5-5M21 17c-1 3-3 6-5 6-1 0-2-1-4-1s-3 1-4 1C5 23 2 17 2 12c0-4 3-6 6-6 2 0 3 1 4 1s3-1 5-1 4 1 5 3c-4 2-5 6-1 8"/></svg><span><small>Download on the</small>App Store</span></a>
+ <a href="https://play.google.com/store/apps/details?id=com.kiwiinsurance.android" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="black" stroke-width=".8"><path d="M3 1L14 12 3 23Z M3 1L18 9 14 12Z M3 23L18 15 14 12Z M14 12L18 9 23 12 18 15Z"/></svg><span><small>Get it on</small>Google Play</span></a>
+</div></div>
+ <div class="kiwiQR"><img loading="lazy" alt="QR code to download Kiwi Insurance" src="app-qr.png" width="160" height="160"><strong>Scan to get the app</strong></div></section>`
 }
